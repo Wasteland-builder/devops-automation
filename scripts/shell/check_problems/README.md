@@ -10,6 +10,11 @@
 
 ```sh
 alias jpt='source /home/ps.sh'(使用单引号)
+```
+
+然后执行
+
+```shell
 chmod u+r /home/ps.sh
 source /etc/profile
 ```
